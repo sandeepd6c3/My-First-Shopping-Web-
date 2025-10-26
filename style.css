@@ -1,0 +1,241 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+  font-family: sans-serif;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: white;
+  padding: 20px 70px;
+}
+.nav1 img {
+  height: 45px;
+  padding-left: 100px;
+}
+.nav2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding-right: 130px;
+  font-size: 17px;
+  text-transform: uppercase;
+}
+
+.section {
+  /* margin: 100px 0; */
+  background-color: lightblue;
+  overflow: hidden;
+  height: 650px;
+}
+.section1 {
+  width: 600px;
+  height: 500px;
+
+  margin-left: 75px;
+  padding: 90px;
+  /* background-color: yellow; */
+}
+
+.section1 h1 {
+  font-size: 60px;
+}
+.section1 p {
+  font-size: 20px;
+}
+
+.section1 .sale {
+  color: #f7444e;
+  font-size: 60px;
+}
+.section1 .button {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 50px;
+  background-color: #f7444e;
+  font-family: "mont";
+}
+.section {
+  background-image: url(photo.jpg);
+  background-size: cover;
+}
+
+.section1 .paragraph {
+  margin-top: 20px;
+  font-family: url(Montserrat-Italic-VariableFont_wght.ttf);
+  width: 55ch;
+}
+
+.middle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 70px;
+  font-size: 50px;
+}
+
+.boxes3 {
+  /* background-color: red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 300px;
+  margin-top: 2px;
+  gap: 50px;
+  color: #ffffff;
+  padding: 45px 50px;
+  text-align: center;
+}
+
+.boxes3 span p {
+  font-size: 16px;
+  font-family: sans-serif;
+  margin-top: 15px;
+}
+.boxes3 i {
+  display: block;
+  margin-bottom: 20px;
+  font-size: 60px;
+  margin-top: 30px;
+}
+
+.boxes3 h5 {
+  font-size: 21px;
+}
+
+.boxes3 .box1 {
+  height: 250px;
+  width: 350px;
+
+  background-color: #002c3e;
+}
+.boxes3 .box2 {
+  height: 250px;
+  width: 350px;
+  background-color: #002c3e;
+}
+.boxes3 .box3 {
+  height: 250px;
+  width: 350px;
+  background-color: #002c3e;
+}
+
+.section3 {
+  height: 500px;
+  /* width: 1000px; */
+  margin-top: 40px;
+  background-color: #d4ced0;
+  background-image: url(arrival-bg.png);
+
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left;
+  background-position-x: 200px;
+}
+.section3 .rightside {
+  width: 500px;
+  margin-left: 800px;
+  padding-top: 130px;
+}
+@font-face {
+  font-family: "MyFont";
+  src: url("fontawesome-webfont.woff2") format("woff2");
+}
+@font-face {
+  font-family: "mont";
+  src: url(Montserrat-VariableFont_wght.ttf);
+}
+
+.section3 .rightside h1 {
+  font-family: "myFont";
+  font-size: 50px;
+  color: #002c3e;
+  padding-bottom: 20px;
+}
+.section3 .rightside p {
+  font-family: "mont";
+  word-spacing: 5px;
+}
+.section3 .shopbutton {
+  font-family: "mont";
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 160px;
+  height: 50px;
+  background-color: #f7444e;
+}
+
+.section4 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 80px;
+}
+.section4 span {
+  color: #f7444e;
+}
+.section4 h1 {
+  font-family: "myFont";
+  font-size: 40px;
+}
+
+/* Subscribe Section Starts   */
+.subscribeSection {
+  height: 350px;
+  background-color: #d4ced0;
+  text-align: center;
+  padding: 70px;
+}
+
+.subscribeSection h3 {
+  font-size: 35px;
+  font-family: "Playfair Display", serif;
+  color: #002c3e;
+  margin: 0px 0px 15px;
+  font-weight: 500px;
+}
+
+.subscribeSection p {
+  font-size: 16px;
+  color: #0c0c0c;
+  margin: 0px 0px 16px;
+  font-family: url(Montserrat-VariableFont_wght.ttf), sans-serif;
+}
+.subscribeSection #Email {
+  width: 50%;
+  height: 50px;
+  background-color: white;
+  margin-top: 15px;
+  padding: 5px 25px;
+  text-align: left;
+  border: none;
+  outline: none;
+  border-radius: 90px;
+  border-color: #ffffff;
+}
+.subscribeSection button {
+  display: inline-block;
+  padding: 10px 45px;
+  color: #ffffff;
+  background-color: #f7444e;
+  border: 1px solid #f7444e;
+  border-radius: 35px;
+  font-size: 16px;
+  font-family: url(Montserrat-VariableFont_wght.ttf), sans-serif;
+  margin: 35px 0px;
+  font-weight: 600px;
+}
